@@ -1,0 +1,195 @@
+.alarms-page {
+  min-height: 100vh;
+  background: linear-gradient(to bottom, var(--blue), var(--blue-light));
+  display: flex;
+  flex-direction: column;
+  color: #fff;
+
+
+  padding: 20px 20px 120px;
+
+  width: 100%;
+  max-width: 1280px;
+  margin: 0 auto;
+  box-sizing: border-box;
+}
+
+
+.alarms-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+  margin-bottom: 25px;
+}
+
+.alarms-title {
+  font-size: 1.4rem;
+  font-weight: 600;
+  color: #fff;
+  line-height: 1.2;
+  text-shadow: 0 0 8px rgba(0,0,0,0.4);
+}
+
+.alarms-create {
+  max-width: max-content;
+  white-space: nowrap;
+  font-size: 0.95rem;
+  line-height: 1.2;
+  padding-left: 16px;
+  padding-right: 16px;
+}
+
+/* Список всех будильников */
+.alarms-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+
+.alarm-card {
+  background: rgba(255,255,255,0.16);
+  border: 2px solid rgba(255,255,255,0.5);
+  border-radius: 16px;
+  box-shadow:
+    0 20px 30px rgba(0,0,0,0.4),
+    0 2px 0 rgba(0,0,0,0.4),
+    inset 0 0 10px rgba(255,255,255,0.25);
+
+  color: #fff;
+  text-shadow: 0 0 6px rgba(0,0,0,0.6);
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 16px 20px;
+  min-height: 90px;
+}
+
+.alarm-info {
+  max-width: 70%;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.alarm-name {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #fff;
+}
+
+.alarm-time {
+  font-size: 0.9rem;
+  color: #fff;
+  opacity: 0.9;
+  line-height: 1.4;
+}
+
+.switch {
+  position: relative;
+  display: inline-block;
+  width: 46px;
+  height: 24px;
+  flex-shrink: 0;
+}
+
+.switch input {
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+.slider-toggle {
+  position: absolute;
+  cursor: pointer;
+  inset: 0;
+  background-color: rgba(255,255,255,0.4);
+  transition: .3s;
+  border-radius: 24px;
+  box-shadow: inset 0 4px 10px rgba(0,0,0,0.5);
+}
+
+.slider-toggle:before {
+  content: "";
+  position: absolute;
+  height: 18px;
+  width: 18px;
+  left: 3px;
+  bottom: 3px;
+  background-color: #fff;
+  border-radius: 50%;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.4);
+  transition: .3s;
+}
+
+
+.switch input:checked + .slider-toggle {
+  background-color: #fff;
+}
+
+.switch input:checked + .slider-toggle:before {
+  transform: translateX(22px);
+  background-color: var(--blue);
+}
+
+
+@media (max-width: 575px) {
+  .alarms-title {
+    font-size: 1.2rem;
+  }
+
+  .alarms-header {
+    align-items: flex-start;
+  }
+
+  .alarms-create {
+    font-size: 0.9rem;
+    padding: 10px 14px;
+  }
+
+  .alarm-card {
+    padding: 14px 16px;
+    min-height: 80px;
+  }
+
+  .alarm-name {
+    font-size: 0.95rem;
+  }
+
+  .alarm-time {
+    font-size: 0.85rem;
+  }
+
+  .switch {
+    width: 44px;
+    height: 24px;
+  }
+
+  .slider-toggle:before {
+    height: 18px;
+    width: 18px;
+  }
+}
+
+@media (min-width: 576px) and (max-width: 1023px) {
+  .alarms-title {
+    font-size: 1.3rem;
+  }
+
+  .alarms-list {
+    gap: 20px;
+  }
+
+  .alarm-name {
+    font-size: 1rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .alarms-title {
+    font-size: 1.4rem;
+  }
+}

@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>SheepSleep — Советы (слайдер)</title>
+
+  <link rel="stylesheet" href="css/common.css" />
+
+  <link rel="stylesheet" href="css/slider-swiper.css" />
+
+  <link
+    rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
+  />
+</head>
+<body>
+
+  <main class="slider-swiper-page">
+
+    <header class="slider-head">
+      <h1 class="slider-title">Рекомендации для сна</h1>
+      <p class="slider-subtitle">Листай советы по улучшению качества сна</p>
+    </header>
+
+    <section class="advice-slider-wrapper">
+
+      <div class="swiper-button-prev"></div>
+
+      <div class="swiper">
+        <div class="swiper-wrapper">
+
+          <div class="swiper-slide advice-card">
+            <h2 class="advice-card__title">1. Ложись раньше</h2>
+            <p class="advice-card__text">
+              Старайся засыпать до 23:00 — это улучшает фазу глубокого сна и помогает организму восстанавливаться быстрее.
+            </p>
+          </div>
+
+          <div class="swiper-slide advice-card">
+            <h2 class="advice-card__title">2. Меньше экрана перед сном</h2>
+            <p class="advice-card__text">
+              Убери телефон за 30 минут до сна. Синий свет мешает выработке мелатонина и не даёт мозгу “выключиться”.
+            </p>
+          </div>
+
+          <div class="swiper-slide advice-card">
+            <h2 class="advice-card__title">3. Дыхание 4–7–8</h2>
+            <p class="advice-card__text">
+              Вдох на 4 секунды, задержка на 7, выдох на 8. Повторить 4–6 раз. Это снижает тревожность и успокаивает сердцебиение.
+            </p>
+          </div>
+
+          <div class="swiper-slide advice-card">
+            <h2 class="advice-card__title">4. Уютный свет</h2>
+            <p class="advice-card__text">
+              Используй тёплое освещение вечером. Холодный белый свет “обманывает” мозг и заставляет думать, что ещё день.
+            </p>
+          </div>
+
+          <div class="swiper-slide advice-card">
+            <h2 class="advice-card__title">5. Ритуал сна</h2>
+            <p class="advice-card__text">
+              Один и тот же спокойный ритуал (душ, чай без кофеина, чтение) даёт телу сигнал “мы идём спать”, и ты засыпаешь быстрее.
+            </p>
+          </div>
+
+        </div>
+
+        <div class="swiper-pagination"></div>
+      </div>
+
+      <div class="swiper-button-next"></div>
+    </section>
+  </main>
+
+  <nav class="bottom-nav">
+    <a href="dashboard.html" class="bottom-nav__link">
+      <img src="https://cdn-icons-png.flaticon.com/512/25/25694.png" alt="Главная" />
+      <span>Главная</span>
+    </a>
+
+    <a href="alarms.html" class="bottom-nav__link">
+      <img src="https://cdn-icons-png.flaticon.com/512/1827/1827379.png" alt="Будильник" />
+      <span>Будильник</span>
+    </a>
+
+    <a href="slider-swiper.html" class="bottom-nav__link bottom-nav__link--active">
+      <img src="https://cdn-icons-png.flaticon.com/512/747/747310.png" alt="Советы" />
+      <span>Советы</span>
+    </a>
+
+    <a href="#" class="bottom-nav__link">
+      <img src="https://cdn-icons-png.flaticon.com/512/1077/1077063.png" alt="Профиль" />
+      <span>Профиль</span>
+    </a>
+  </nav>
+
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+  <script>
+    const swiper = new Swiper('.swiper', {
+      loop: false,
+
+      pagination: {
+        el: '.swiper-pagination',
+        clickable: true,
+      },
+
+      navigation: {
+        nextEl: '.swiper-button-next',
+        prevEl: '.swiper-button-prev',
+      },
+
+      breakpoints: {
+        0: {
+          slidesPerView: 1,
+          spaceBetween: 16,
+        },
+        576: {
+          slidesPerView: 2,
+          spaceBetween: 16,
+        },
+        1024: {
+          slidesPerView: 3,
+          spaceBetween: 20,
+        },
+      },
+    });
+  </script>
+
+</body>
+</html>

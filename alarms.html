@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SheepSleep — Будильники</title>
+
+  <link rel="stylesheet" href="css/common.css" />
+  <link rel="stylesheet" href="css/alarms.css" />
+</head>
+<body>
+
+  <main class="alarms-page">
+    <header class="alarms-header">
+      <h1 class="alarms-title">Будильники</h1>
+
+      <button class="alarms-create btn btn--primary">
+        Создать
+      </button>
+    </header>
+
+    <section class="alarms-list">
+
+      <div class="alarm-card">
+        <div class="alarm-info">
+          <div class="alarm-name">Сеанс 1</div>
+          <div class="alarm-time">07:00 – 09:00</div>
+        </div>
+
+        <label class="switch">
+          <input type="checkbox" checked />
+          <span class="slider-toggle"></span>
+        </label>
+      </div>
+
+      <div class="alarm-card">
+        <div class="alarm-info">
+          <div class="alarm-name">Сеанс 2</div>
+          <div class="alarm-time">09:30 – 11:00</div>
+        </div>
+
+        <label class="switch">
+          <input type="checkbox" />
+          <span class="slider-toggle"></span>
+        </label>
+      </div>
+
+      <div class="alarm-card">
+        <div class="alarm-info">
+          <div class="alarm-name">Дневной сон</div>
+          <div class="alarm-time">14:15 – 15:00</div>
+        </div>
+
+        <label class="switch">
+          <input type="checkbox" checked />
+          <span class="slider-toggle"></span>
+        </label>
+      </div>
+
+    </section>
+  </main>
+
+  <nav class="bottom-nav">
+    <a href="dashboard.html" class="bottom-nav__link">
+      <img src="https://cdn-icons-png.flaticon.com/512/25/25694.png" alt="Главная" />
+      <span>Главная</span>
+    </a>
+
+    <a href="alarms.html" class="bottom-nav__link bottom-nav__link--active">
+      <img src="https://cdn-icons-png.flaticon.com/512/1827/1827379.png" alt="Будильник" />
+      <span>Будильник</span>
+    </a>
+
+    <a href="slider-swiper.html" class="bottom-nav__link">
+      <img src="https://cdn-icons-png.flaticon.com/512/747/747310.png" alt="Советы" />
+      <span>Советы</span>
+    </a>
+
+    <a href="#" class="bottom-nav__link">
+      <img src="https://cdn-icons-png.flaticon.com/512/1077/1077063.png" alt="Профиль" />
+      <span>Профиль</span>
+    </a>
+  </nav>
+
+</body>
+</html>

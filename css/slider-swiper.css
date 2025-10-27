@@ -1,0 +1,182 @@
+.slider-swiper-page {
+  min-height: 100vh;
+  background: linear-gradient(to bottom, var(--blue), var(--blue-light));
+
+  display: flex;
+  flex-direction: column;
+  color: #fff;
+
+  padding: 20px 20px 120px;
+
+  width: 100%;
+  max-width: 1280px;
+  margin: 0 auto;
+  box-sizing: border-box;
+}
+
+.slider-head {
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+.slider-title {
+  font-size: 1.4rem;
+  font-weight: 600;
+  margin-bottom: 8px;
+  color: #fff;
+  text-shadow: 0 0 8px rgba(0,0,0,0.4);
+}
+
+.slider-subtitle {
+  font-size: 0.95rem;
+  opacity: 0.9;
+  line-height: 1.4;
+  color: #fff;
+  text-shadow: 0 0 8px rgba(0,0,0,0.4);
+}
+
+.advice-slider-wrapper {
+  position: relative;
+  width: 100%;
+  max-width: 1100px;
+  margin: 0 auto;
+
+  padding-bottom: 40px;
+  box-sizing: border-box;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.swiper {
+  width: 100%;
+  max-width: 1000px;
+  box-sizing: border-box;
+  padding: 10px 10px 50px;
+}
+
+.advice-card {
+  background: rgba(255,255,255,0.16);
+  border: 2px solid rgba(255,255,255,0.5);
+  border-radius: 16px;
+
+  box-shadow:
+    0 20px 30px rgba(0,0,0,0.4),
+    0 2px 0 rgba(0,0,0,0.4),
+    inset 0 0 10px rgba(255,255,255,0.25);
+
+  color: #fff;
+  text-shadow: 0 0 6px rgba(0,0,0,0.6);
+
+  min-height: 170px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  line-height: 1.4;
+}
+
+.advice-card__title {
+  font-size: 1.05rem;
+  font-weight: 600;
+  margin-bottom: 10px;
+  line-height: 1.4;
+  color: #fff;
+}
+
+.advice-card__text {
+  font-size: 0.95rem;
+  line-height: 1.4;
+  opacity: 0.9;
+  color: #fff;
+}
+
+.swiper-pagination-bullet {
+  background: rgba(255,255,255,0.6);
+  opacity: 1;
+}
+.swiper-pagination-bullet-active {
+  background: #fff;
+}
+
+.swiper-button-prev,
+.swiper-button-next {
+  color: #fff;
+  text-shadow: 0 0 6px rgba(0,0,0,0.6);
+  filter: drop-shadow(0 8px 12px rgba(0,0,0,0.6));
+  transition: 0.2s;
+}
+
+.swiper-button-prev:hover,
+.swiper-button-next:hover {
+  transform: scale(1.1);
+}
+
+.swiper-button-prev::after,
+.swiper-button-next::after {
+  font-size: 20px;
+}
+
+@media (max-width: 575px) {
+  .slider-title {
+    font-size: 1.2rem;
+  }
+
+  .swiper {
+    padding: 10px 10px 48px;
+  }
+
+  .advice-card {
+    min-height: 160px;
+    padding: 16px 18px 20px;
+    border-radius: 14px;
+  }
+
+  .advice-card__title {
+    font-size: 1rem;
+    margin-bottom: 8px;
+  }
+
+  .advice-card__text {
+    font-size: 0.9rem;
+    line-height: 1.45;
+  }
+
+  .swiper-button-prev,
+  .swiper-button-next {
+    display: none;
+  }
+}
+
+@media (min-width: 576px) and (max-width: 1023px) {
+  .slider-title {
+    font-size: 1.3rem;
+  }
+
+  .advice-card {
+    min-height: 170px;
+  }
+
+  .swiper-button-prev,
+  .swiper-button-next {
+    display: flex;
+  }
+}
+
+@media (min-width: 1024px) {
+  .slider-title {
+    font-size: 1.4rem;
+  }
+
+  .advice-card {
+    min-height: 180px;
+    max-width: 320px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .swiper-button-prev::after,
+  .swiper-button-next::after {
+    font-size: 24px;
+  }
+}

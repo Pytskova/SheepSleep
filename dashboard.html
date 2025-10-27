@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SheepSleep — Статистика сна</title>
+
+  <link rel="stylesheet" href="css/common.css" />
+  <link rel="stylesheet" href="css/dashboard.css" />
+</head>
+<body>
+
+  <main class="dashboard">
+    <header class="dashboard__header">
+      <h1 class="dashboard__title">Статистика сна</h1>
+
+      <nav class="dashboard__months">
+        <button class="month-arrow">&lt;</button>
+        <span class="dashboard__current-month">Май</span>
+        <button class="month-arrow">&gt;</button>
+      </nav>
+
+      <ul class="dashboard__days">
+        <li>12</li>
+        <li>13</li>
+        <li>14</li>
+        <li class="active">15</li>
+        <li>16</li>
+        <li>17</li>
+        <li>18</li>
+      </ul>
+    </header>
+
+    <section class="dashboard__content">
+      <div class="dashboard__chart">
+        <div class="dashboard__circle">
+          <p class="dashboard__time">5:55</p>
+          <p class="dashboard__subtitle">
+            Предполагаемое время<br />сна: 7:20
+          </p>
+        </div>
+      </div>
+
+      <div class="dashboard__buttons">
+        <button class="btn btn--secondary">Звуки</button>
+        <button class="btn btn--primary">Изменить время сна</button>
+      </div>
+    </section>
+  </main>
+
+  <nav class="bottom-nav">
+    <a href="dashboard.html" class="bottom-nav__link bottom-nav__link--active">
+      <img src="https://cdn-icons-png.flaticon.com/512/25/25694.png" alt="Главная" />
+      <span>Главная</span>
+    </a>
+
+    <a href="alarms.html" class="bottom-nav__link">
+      <img src="https://cdn-icons-png.flaticon.com/512/1827/1827379.png" alt="Будильник" />
+      <span>Будильник</span>
+    </a>
+
+    <a href="slider-swiper.html" class="bottom-nav__link">
+      <img src="https://cdn-icons-png.flaticon.com/512/747/747310.png" alt="Советы" />
+      <span>Советы</span>
+    </a>
+
+    <a href="#" class="bottom-nav__link">
+      <img src="https://cdn-icons-png.flaticon.com/512/1077/1077063.png" alt="Профиль" />
+      <span>Профиль</span>
+    </a>
+  </nav>
+
+</body>
+</html>

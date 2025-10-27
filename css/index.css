@@ -1,0 +1,73 @@
+.welcome-page {
+  min-height: 100vh;
+  background: linear-gradient(to bottom, var(--blue), var(--blue-light));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+
+  padding: 20px;
+}
+
+.welcome__container {
+  text-align: center;
+  width: 90%;
+  max-width: 400px;
+}
+
+.welcome__title {
+  font-size: 2.4rem;
+  font-weight: 700;
+  margin-bottom: 20px;
+  color: #fff;
+  text-shadow: 0 0 10px rgba(255,255,255,0.6);
+}
+
+.welcome__logo {
+  width: 140px;
+  height: auto;
+  margin-bottom: 20px;
+  filter: brightness(0) invert(1); 
+}
+
+.welcome__text {
+  font-size: 1.1rem;
+  margin-bottom: 30px;
+  color: #e8f0ff;
+  line-height: 1.4;
+}
+
+.welcome__buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+@media (max-width: 575px) {
+  .welcome__title {
+    font-size: 1.9rem;
+  }
+
+  .welcome__logo {
+    width: 110px;
+  }
+
+  .welcome__text {
+    font-size: 1rem;
+    margin-bottom: 24px;
+  }
+
+  .welcome__buttons {
+    gap: 10px;
+  }
+}
+
+@media (min-width: 576px) and (max-width: 1023px) {
+  .welcome__title {
+    font-size: 2.2rem;
+  }
+
+  .welcome__logo {
+    width: 150px;
+  }
+}
